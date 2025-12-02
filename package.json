@@ -4,7 +4,7 @@
   "description": "crud operation",
   "main": "app.js",
   "scripts": {
-    "dev": "nodemon app.js",
+    "dev": "node init && nodemon app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "Nadira",
@@ -16,6 +16,7 @@
     "nodemon": "^3.1.11"
   },
   "devDependencies": {
+    "@prisma/client": "^6.19.0",
     "@types/node": "^24.10.1",
     "prisma": "^6.19.0",
     "tsx": "^4.20.6",
